@@ -72,7 +72,7 @@ This method work but you will have to configure all key for the players every te
 
 **Testing with GummballBattle dev version**
 
-Download the GummballBattle dev version here. This version setup already two player and run the game immediately. 
+Download the GummballBattle dev version [here](https://github.com/JejeB/GummBallBattleDevVersion). This version setup already two player and run the game immediately. 
 If you want to add new player add this code in `sketch.js` in function `initPlayers`. 
 ```javascript
 var player3 = new Player ();
